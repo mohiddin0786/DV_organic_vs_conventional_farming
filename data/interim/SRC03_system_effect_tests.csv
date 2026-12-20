@@ -1,0 +1,17 @@
+source_id,variable,depth,statistic,p_value,significant_at_0.05,note
+SRC03,soc_pct,both depths,X2=8.15,0.04,yes,effect of farming system (4 levels); mixed models
+SRC03,total_n_pct,both depths,X2=8.65,0.03,yes,effect of farming system (4 levels); mixed models
+SRC03,total_p,both depths,F=0.26,0.85,no,effect of farming system (4 levels); mixed models
+SRC03,total_k,both depths,F=0.05,0.98,no,effect of farming system (4 levels); mixed models
+SRC03,soc_pct,0-20 cm,X2=3.61,0.31,no,effect of farming system (4 levels); mixed models
+SRC03,total_n_pct,0-20 cm,X2=9.38,0.02,yes,effect of farming system (4 levels); mixed models
+SRC03,total_p,0-20 cm,F=0.74,0.55,no,effect of farming system (4 levels); mixed models
+SRC03,total_k,0-20 cm,F=0.03,0.99,no,effect of farming system (4 levels); mixed models
+SRC03,soc_pct,20-40 cm,X2=1.42,0.7,no,effect of farming system (4 levels); mixed models
+SRC03,total_n_pct,20-40 cm,X2=4.85,0.18,no,effect of farming system (4 levels); mixed models
+SRC03,total_p,20-40 cm,F=0.40,0.76,no,effect of farming system (4 levels); mixed models
+SRC03,total_k,20-40 cm,F=0.25,0.86,no,effect of farming system (4 levels); mixed models
+SRC03,ph,both depths,X2=4.49,0.21,no,effect of farming system (4 levels); mixed models
+SRC03,ec,both depths,X2=1.60,0.66,no,effect of farming system (4 levels); mixed models
+SRC03,bulk_density,"0-20 cm (2016,2018)",F=5.32,0.002,yes,effect of farming system (4 levels); mixed models
+SRC03,soc_stock,"0-20 cm (2016,2018)",F=3.12,0.03,yes,effect of farming system (4 levels); mixed models

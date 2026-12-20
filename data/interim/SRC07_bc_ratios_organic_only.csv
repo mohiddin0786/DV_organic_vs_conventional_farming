@@ -1,0 +1,38 @@
+source_id,cropping_system,bc_ratio,note
+SRC07,Babycorn-Potato-Greengram,2.38,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Brinjal-Sunflower,1.41,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Cabbage-Radish-Capsicum,0.81,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Cauliflower-Radish-Tomato,1.42,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,French bean-Cauliflower-French bean,0.86,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Ginger,1.97,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Groundnut-Sorghum,3.52,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Maize-Cotton,2.6,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Maize-Garlic,1.83,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Maize-Mustard-Radish-Green gram,1.87,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Maize-Potato-Okra,1.73,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Potato-Chickpea,3.06,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Berseem,3.46,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Carrot,4.34,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-French bean,3.18,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Mustard (entry 1),1.04,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Potato,2.06,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Potato-Okra,3.34,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Barley+Mustard-Green gram,1.9,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Lentil-Sesbania(GM),0.97,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Mustard-Sesbania(GM),1.19,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Pea(veg)-Sesbania(GM),2.16,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Dolichos bean,0.94,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Groundnut,1.35,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Maize,1.12,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Mustard (entry 2),0.75,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Pea-Sorghum(F),2.99,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Potato-Radish,1.91,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Rice-Wheat-Sesbania(GM),1.35,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Sorghum(F)-Pea-Okra,2.69,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Soybean-Wheat,3.0,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Soybean-Berseem,1.58,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Soybean-Chickpea,2.11,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Soybean-Isabgol,2.44,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Soybean-Mustard,1.94,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Turmeric,1.91,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic
+SRC07,Turmeric+Onion,1.26,organic only; assumes 20-25% premium; mean over years and locations; not a comparison with inorganic

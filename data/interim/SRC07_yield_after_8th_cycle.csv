@@ -1,0 +1,4 @@
+source_id,direction,crops,pct_min,pct_max
+SRC07,advantage,"Basmati rice, soybean, garlic, groundnut, cauliflower, tomato",4,6
+SRC07,advantage,"Green gram, onion, chilli, cabbage, turmeric",7,14
+SRC07,reduction,"Wheat, mustard, lentil, potato, French bean",5,8

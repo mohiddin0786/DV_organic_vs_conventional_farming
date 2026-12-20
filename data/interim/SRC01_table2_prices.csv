@@ -1,0 +1,5 @@
+source_id,year,cotton_inr_per_kg,organic_cotton_premium_inr_per_kg,premium_used_in_calcs,soybean_inr_per_kg,wheat_inr_per_kg,labour_inr_per_hour
+SRC01,2007,23.3,4.7,no,15.5,10.4,7.5
+SRC01,2008,26.8,3.3,no,20,11,9
+SRC01,2009,31.5,3.3,no,22.5,12,11.3
+SRC01,2010,49,4,yes,22.5,12,12.5

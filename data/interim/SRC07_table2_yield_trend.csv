@@ -1,0 +1,70 @@
+source_id,table,crop,n_observations,mean_organic_yield,yield_unit,organic_year,pct_change_vs_inorganic,pct_unit,note
+SRC07,Table 2,Basmati rice,67,3099,kg/ha,1,-13,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Basmati rice,67,3099,kg/ha,2,-14,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Basmati rice,67,3099,kg/ha,3,-3,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Basmati rice,67,3099,kg/ha,4,2,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Basmati rice,67,3099,kg/ha,5,2,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Basmati rice,67,3099,kg/ha,6,8,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Basmati rice,67,3099,kg/ha,7,7,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Rice,56,3639,kg/ha,1,-12,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Rice,56,3639,kg/ha,2,-13,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Rice,56,3639,kg/ha,3,5,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Rice,56,3639,kg/ha,4,2,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Rice,56,3639,kg/ha,5,1,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Rice,56,3639,kg/ha,6,2,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Rice,56,3639,kg/ha,7,1,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Wheat,56,2952,kg/ha,1,-15,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Wheat,56,2952,kg/ha,2,-9,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Wheat,56,2952,kg/ha,3,-7,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Wheat,56,2952,kg/ha,4,-3,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Wheat,56,2952,kg/ha,5,-7,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Wheat,56,2952,kg/ha,6,-13,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Wheat,56,2952,kg/ha,7,-4,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Maize,55,4541,kg/ha,1,-5,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Maize,55,4541,kg/ha,2,9,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Maize,55,4541,kg/ha,3,4,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Maize,55,4541,kg/ha,4,0,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Maize,55,4541,kg/ha,5,3,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Maize,55,4541,kg/ha,6,10,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Maize,55,4541,kg/ha,7,16,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Green gram,12,905,kg/ha,2,-4,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Green gram,12,905,kg/ha,4,-9,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Green gram,12,905,kg/ha,5,3,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Green gram,12,905,kg/ha,6,13,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Green gram,12,905,kg/ha,7,13,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Chickpea,25,1269,kg/ha,1,-10,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Chickpea,25,1269,kg/ha,2,5,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Chickpea,25,1269,kg/ha,3,9,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Chickpea,25,1269,kg/ha,4,3,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Chickpea,25,1269,kg/ha,5,0,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Chickpea,25,1269,kg/ha,6,1,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Chickpea,25,1269,kg/ha,7,5,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Soybean,58,1697,kg/ha,1,1,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Soybean,58,1697,kg/ha,2,1,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Soybean,58,1697,kg/ha,3,5,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Soybean,58,1697,kg/ha,4,0,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Soybean,58,1697,kg/ha,5,3,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Soybean,58,1697,kg/ha,6,0,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Soybean,58,1697,kg/ha,7,12,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cotton,29,1243,kg/ha,1,8,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cotton,29,1243,kg/ha,2,9,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cotton,29,1243,kg/ha,3,11,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cotton,29,1243,kg/ha,4,12,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cotton,29,1243,kg/ha,5,11,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cotton,29,1243,kg/ha,6,14,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cotton,29,1243,kg/ha,7,12,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Garlic,9,7878,kg/ha,1,-10,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Garlic,9,7878,kg/ha,2,-19,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Garlic,9,7878,kg/ha,3,8,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Garlic,9,7878,kg/ha,4,15,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cauliflower,12,10683,kg/ha,1,-8,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cauliflower,12,10683,kg/ha,2,-8,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cauliflower,12,10683,kg/ha,3,4,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Cauliflower,12,10683,kg/ha,4,2,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Tomato,11,20577,kg/ha,1,-13,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Tomato,11,20577,kg/ha,2,-13,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Tomato,11,20577,kg/ha,3,-30,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Tomato,11,20577,kg/ha,4,-28,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Tomato,11,20577,kg/ha,5,35,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Tomato,11,20577,kg/ha,6,26,% vs inorganic,across NPOF centres; organic-management year since start
+SRC07,Table 2,Tomato,11,20577,kg/ha,7,20,% vs inorganic,across NPOF centres; organic-management year since start

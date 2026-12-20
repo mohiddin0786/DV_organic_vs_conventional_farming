@@ -1,0 +1,18 @@
+source_id,objective,system,depth,period,metric,value,unit,spread,spread_type,note
+SRC04,soil_health,organic,0-40 cm,2010-2021,soc_increase_approx,4,mg/g,,none,printed as '~4 mg/g' (1 mg/g = 0.1 % SOC); total C minus inorganic C
+SRC04,soil_health,conventional,0-40 cm,2010-2021,soc_increase_approx,2,mg/g,,none,printed as '~2 mg/g'
+SRC04,soil_health,organic,0-40 cm,"5 yrs: 2010,2011,2015,2019,2022",soc_vs_cotton_yield_r2,0.82,R2,,none,P<0.05; only 5 data points; poster says each +1 mg/g SOC -> +456 kg/ha cotton (system not unambiguous in extracted text)
+SRC04,soil_health,conventional,0-40 cm,"5 yrs: 2010,2011,2015,2019,2022",soc_vs_cotton_yield_r2,0.22,R2,,none,P>0.05; only 5 data points
+SRC04,soil_health,organic vs conventional,topsoil,year 12,bulk_density_difference,lower in organic,,,none,P=0.03; year 14/15 no difference; year 17 P=0.07 (values only in figure)
+SRC04,inputs_context,organic,,annual,n_input_cotton,100,kg/ha,,none,poster table
+SRC04,inputs_context,conventional,,annual,n_input_cotton,175,kg/ha,,none,poster table
+SRC04,inputs_context,organic,,annual,n_input_wheat1,70,kg/ha,,none,poster table
+SRC04,inputs_context,conventional,,annual,n_input_wheat1,150,kg/ha,,none,poster table
+SRC04,inputs_context,organic,,annual,n_input_soybean,30,kg/ha,,none,poster table
+SRC04,inputs_context,conventional,,annual,n_input_soybean,30,kg/ha,,none,poster table
+SRC04,inputs_context,organic,,annual,n_input_wheat2,50,kg/ha,,none,poster table
+SRC04,inputs_context,conventional,,annual,n_input_wheat2,150,kg/ha,,none,poster table
+SRC04,inputs_context,organic,,annual,compost_cotton,13.8,t/ha,,none,conventional: NA; conventional got 7.1 t/ha FYM every 2nd year in years 0-11
+SRC04,inputs_context,organic,,annual,compost_wheat1,11.6,t/ha,,none,conventional: NA; conventional got 7.1 t/ha FYM every 2nd year in years 0-11
+SRC04,inputs_context,organic,,annual,compost_soybean,4.3,t/ha,,none,conventional: NA; conventional got 7.1 t/ha FYM every 2nd year in years 0-11
+SRC04,inputs_context,organic,,annual,compost_wheat2,10.3,t/ha,,none,conventional: NA; conventional got 7.1 t/ha FYM every 2nd year in years 0-11

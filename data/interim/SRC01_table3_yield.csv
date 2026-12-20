@@ -1,0 +1,51 @@
+source_id,table,system,system_group,period,crop,value,unit,spread,spread_type,tukey_letter,note
+SRC01,Table 3,BIODYN,organic,cycle1 (2007-08),seed_cotton,2047,kg/ha,68,sem,c,
+SRC01,Table 3,BIODYN,organic,cycle1 (2007-08),soybean,1399,kg/ha,158,sem,a,
+SRC01,Table 3,BIODYN,organic,cycle1 (2007-08),wheat,2997,kg/ha,153,sem,c,
+SRC01,Table 3,BIODYN,organic,cycle1 (2007-08),total_rotation,6443,kg/ha,104,sem,b,sum over crops in rotation
+SRC01,Table 3,BIOORG,organic,cycle1 (2007-08),seed_cotton,2072,kg/ha,49,sem,c,
+SRC01,Table 3,BIOORG,organic,cycle1 (2007-08),soybean,1536,kg/ha,192,sem,a,
+SRC01,Table 3,BIOORG,organic,cycle1 (2007-08),wheat,2831,kg/ha,121,sem,c,
+SRC01,Table 3,BIOORG,organic,cycle1 (2007-08),total_rotation,6440,kg/ha,187,sem,b,sum over crops in rotation
+SRC01,Table 3,CON,conventional,cycle1 (2007-08),seed_cotton,2700,kg/ha,141,sem,b,
+SRC01,Table 3,CON,conventional,cycle1 (2007-08),soybean,1483,kg/ha,155,sem,a,
+SRC01,Table 3,CON,conventional,cycle1 (2007-08),wheat,4262,kg/ha,221,sem,a,
+SRC01,Table 3,CON,conventional,cycle1 (2007-08),total_rotation,8444,kg/ha,146,sem,a,sum over crops in rotation
+SRC01,Table 3,CONBtC,conventional,cycle1 (2007-08),seed_cotton,3133,kg/ha,176,sem,a,
+SRC01,Table 3,CONBtC,conventional,cycle1 (2007-08),soybean,1473,kg/ha,195,sem,a,
+SRC01,Table 3,CONBtC,conventional,cycle1 (2007-08),wheat,3730,kg/ha,272,sem,b,
+SRC01,Table 3,CONBtC,conventional,cycle1 (2007-08),total_rotation,8336,kg/ha,254,sem,a,sum over crops in rotation
+SRC01,Table 3,BIODYN,organic,cycle2 (2009-10),seed_cotton,1894,kg/ha,108,sem,a,
+SRC01,Table 3,BIODYN,organic,cycle2 (2009-10),soybean,1807,kg/ha,87,sem,ab,
+SRC01,Table 3,BIODYN,organic,cycle2 (2009-10),wheat,3338,kg/ha,207,sem,a,
+SRC01,Table 3,BIODYN,organic,cycle2 (2009-10),total_rotation,7039,kg/ha,268,sem,b,sum over crops in rotation
+SRC01,Table 3,BIOORG,organic,cycle2 (2009-10),seed_cotton,1942,kg/ha,103,sem,a,
+SRC01,Table 3,BIOORG,organic,cycle2 (2009-10),soybean,1739,kg/ha,117,sem,b,
+SRC01,Table 3,BIOORG,organic,cycle2 (2009-10),wheat,3303,kg/ha,191,sem,a,
+SRC01,Table 3,BIOORG,organic,cycle2 (2009-10),total_rotation,6984,kg/ha,239,sem,b,sum over crops in rotation
+SRC01,Table 3,CON,conventional,cycle2 (2009-10),seed_cotton,1614,kg/ha,43,sem,a,
+SRC01,Table 3,CON,conventional,cycle2 (2009-10),soybean,1993,kg/ha,108,sem,a,
+SRC01,Table 3,CON,conventional,cycle2 (2009-10),wheat,3273,kg/ha,175,sem,a,
+SRC01,Table 3,CON,conventional,cycle2 (2009-10),total_rotation,6880,kg/ha,119,sem,b,sum over crops in rotation
+SRC01,Table 3,CONBtC,conventional,cycle2 (2009-10),seed_cotton,1834,kg/ha,179,sem,(a),
+SRC01,Table 3,CONBtC,conventional,cycle2 (2009-10),wheat2,1573,kg/ha,169,sem,,second wheat after early-uprooted Bt cotton (CONBtC only)
+SRC01,Table 3,CONBtC,conventional,cycle2 (2009-10),soybean,1997,kg/ha,161,sem,a,
+SRC01,Table 3,CONBtC,conventional,cycle2 (2009-10),wheat,3481,kg/ha,182,sem,a,
+SRC01,Table 3,CONBtC,conventional,cycle2 (2009-10),total_rotation,8885,kg/ha,390,sem,a,includes wheat2; sum over crops in rotation
+SRC01,Table 3,BIODYN,organic,average 2007-10,seed_cotton,1971,kg/ha,64,sem,,
+SRC01,Table 3,BIODYN,organic,average 2007-10,soybean,1603,kg/ha,104,sem,,
+SRC01,Table 3,BIODYN,organic,average 2007-10,wheat,3167,kg/ha,132,sem,,
+SRC01,Table 3,BIODYN,organic,average 2007-10,total_rotation,6741,kg/ha,270,sem,,sum over crops in rotation
+SRC01,Table 3,BIOORG,organic,average 2007-10,seed_cotton,2007,kg/ha,56,sem,,
+SRC01,Table 3,BIOORG,organic,average 2007-10,soybean,1638,kg/ha,114,sem,,
+SRC01,Table 3,BIOORG,organic,average 2007-10,wheat,3067,kg/ha,125,sem,,
+SRC01,Table 3,BIOORG,organic,average 2007-10,total_rotation,6712,kg/ha,257,sem,,sum over crops in rotation
+SRC01,Table 3,CON,conventional,average 2007-10,seed_cotton,2157,kg/ha,157,sem,,
+SRC01,Table 3,CON,conventional,average 2007-10,soybean,1738,kg/ha,113,sem,,
+SRC01,Table 3,CON,conventional,average 2007-10,wheat,3767,kg/ha,187,sem,,
+SRC01,Table 3,CON,conventional,average 2007-10,total_rotation,7662,kg/ha,455,sem,,sum over crops in rotation
+SRC01,Table 3,CONBtC,conventional,average 2007-10,seed_cotton,2484,kg/ha,207,sem,,
+SRC01,Table 3,CONBtC,conventional,average 2007-10,wheat2,787,kg/ha,,none,,second wheat after early-uprooted Bt cotton (CONBtC only); shown in brackets in paper (average over 4 yrs incl. years without wheat2)
+SRC01,Table 3,CONBtC,conventional,average 2007-10,soybean,1735,kg/ha,140,sem,,
+SRC01,Table 3,CONBtC,conventional,average 2007-10,wheat,3605,kg/ha,161,sem,,
+SRC01,Table 3,CONBtC,conventional,average 2007-10,total_rotation,8610,kg/ha,376,sem,,sum over crops in rotation

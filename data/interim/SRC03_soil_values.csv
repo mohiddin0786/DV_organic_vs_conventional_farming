@@ -1,0 +1,23 @@
+source_id,objective,system,depth,period,metric,value,unit,spread,spread_type,note
+SRC03,soil_health,pre-trial (all plots),not stated,2007 start,clay_content,600,g/kg,,none,baseline cited from Forster et al. 2013
+SRC03,soil_health,pre-trial (all plots),not stated,2007 start,ph_h2o,8.7,pH,,none,baseline cited from Forster et al. 2013
+SRC03,soil_health,pre-trial (all plots),not stated,2007 start,organic_carbon,5.0,g/kg,,none,baseline cited from Forster et al. 2013
+SRC03,soil_health,pre-trial (all plots),not stated,2007 start,olsen_p,7.0,mg/kg,,none,baseline cited from Forster et al. 2013
+SRC03,soil_health,BIODYN,0-20 cm,2016+2018,soc_stock,23.6,t/ha,0.23,as_printed_plusminus_type_not_stated,fixed-depth: SOC% x BD x depth
+SRC03,soil_health,BIOORG,0-20 cm,2016+2018,soc_stock,22.8,t/ha,0.18,as_printed_plusminus_type_not_stated,fixed-depth: SOC% x BD x depth
+SRC03,soil_health,CON,0-20 cm,2016+2018,soc_stock,22.3,t/ha,0.28,as_printed_plusminus_type_not_stated,fixed-depth: SOC% x BD x depth
+SRC03,soil_health,CONBT,0-20 cm,2016+2018,soc_stock,17.6,t/ha,0.22,as_printed_plusminus_type_not_stated,fixed-depth: SOC% x BD x depth
+SRC03,soil_health,BIODYN,0-20 cm,2016+2018,bulk_density,0.99,g/cm3,0.05,as_printed_plusminus_type_not_stated,only CON differs significantly from the other three
+SRC03,soil_health,BIOORG,0-20 cm,2016+2018,bulk_density,1.02,g/cm3,0.05,as_printed_plusminus_type_not_stated,only CON differs significantly from the other three
+SRC03,soil_health,CON,0-20 cm,2016+2018,bulk_density,1.13,g/cm3,0.03,as_printed_plusminus_type_not_stated,only CON differs significantly from the other three
+SRC03,soil_health,CONBT,0-20 cm,2016+2018,bulk_density,1.01,g/cm3,0.04,as_printed_plusminus_type_not_stated,only CON differs significantly from the other three
+SRC03,soil_health,all systems pooled,0-20 cm,2007-2018,soc_pct,0.975,%,,none,
+SRC03,soil_health,all systems pooled,0-20 cm,2007-2018,total_n_pct,0.09,%,,none,
+SRC03,soil_health,all systems pooled,0-20 cm,2007-2018,total_k,10.35,g/kg,0.13,as_printed_plusminus_type_not_stated,
+SRC03,soil_health,all systems pooled,0-20 cm,2007-2018,ph,8.2,pH,,none,
+SRC03,soil_health,all systems pooled,0-20 cm,2007-2018,ec,0.23,dS/m,,none,
+SRC03,soil_health,all systems pooled,20-40 cm,2007-2018,soc_pct,0.748,%,,none,
+SRC03,soil_health,all systems pooled,20-40 cm,2007-2018,total_n_pct,0.08,%,,none,
+SRC03,soil_health,all systems pooled,20-40 cm,2007-2018,total_k,11.66,g/kg,0.13,as_printed_plusminus_type_not_stated,
+SRC03,soil_health,all systems pooled,20-40 cm,2007-2018,ph,8.3,pH,,none,
+SRC03,soil_health,all systems pooled,20-40 cm,2007-2018,ec,0.22,dS/m,,none,

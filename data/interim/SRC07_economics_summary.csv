@@ -1,0 +1,8 @@
+source_id,metric,value,unit,condition
+SRC07,net_return_difference_organic_vs_inorganic,17,%,"across NPOF locations, assuming 20-25% price premium for organic"
+SRC07,cost_of_cultivation_difference_organic_vs_inorganic,13,%,"organic higher, mainly handling of bulky manures"
+SRC07,soc_increase_organic_vs_inorganic,22,%,over 6 years (research summary bullet)
+SRC07,organic_nutrient_source_share_of_operational_cost_min,28,%,"organic cultivation, across crops"
+SRC07,organic_nutrient_source_share_of_operational_cost_max,85,%,"organic cultivation, across crops"
+SRC07,nonorganic_nutrient_source_share_of_operational_cost_min,16,%,non-organic cultivation
+SRC07,nonorganic_nutrient_source_share_of_operational_cost_max,68,%,non-organic cultivation
