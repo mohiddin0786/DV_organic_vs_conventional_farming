@@ -1,0 +1,121 @@
+source,crop,period,depth,system,system_group,metric,value,unit,spread,spread_type,note
+SRC01,cotton,cycle1 (2007-08),,BIODYN,organic,yield,2047,kg/ha,68,sem,
+SRC01,soybean,cycle1 (2007-08),,BIODYN,organic,yield,1399,kg/ha,158,sem,
+SRC01,wheat,cycle1 (2007-08),,BIODYN,organic,yield,2997,kg/ha,153,sem,
+SRC01,total_rotation,cycle1 (2007-08),,BIODYN,organic,yield,6443,kg/ha,104,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle1 (2007-08),,BIOORG,organic,yield,2072,kg/ha,49,sem,
+SRC01,soybean,cycle1 (2007-08),,BIOORG,organic,yield,1536,kg/ha,192,sem,
+SRC01,wheat,cycle1 (2007-08),,BIOORG,organic,yield,2831,kg/ha,121,sem,
+SRC01,total_rotation,cycle1 (2007-08),,BIOORG,organic,yield,6440,kg/ha,187,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle1 (2007-08),,CON,conventional,yield,2700,kg/ha,141,sem,
+SRC01,soybean,cycle1 (2007-08),,CON,conventional,yield,1483,kg/ha,155,sem,
+SRC01,wheat,cycle1 (2007-08),,CON,conventional,yield,4262,kg/ha,221,sem,
+SRC01,total_rotation,cycle1 (2007-08),,CON,conventional,yield,8444,kg/ha,146,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle1 (2007-08),,CONBT,conventional,yield,3133,kg/ha,176,sem,
+SRC01,soybean,cycle1 (2007-08),,CONBT,conventional,yield,1473,kg/ha,195,sem,
+SRC01,wheat,cycle1 (2007-08),,CONBT,conventional,yield,3730,kg/ha,272,sem,
+SRC01,total_rotation,cycle1 (2007-08),,CONBT,conventional,yield,8336,kg/ha,254,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,BIODYN,organic,yield,1894,kg/ha,108,sem,
+SRC01,soybean,cycle2 (2009-10),,BIODYN,organic,yield,1807,kg/ha,87,sem,
+SRC01,wheat,cycle2 (2009-10),,BIODYN,organic,yield,3338,kg/ha,207,sem,
+SRC01,total_rotation,cycle2 (2009-10),,BIODYN,organic,yield,7039,kg/ha,268,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,BIOORG,organic,yield,1942,kg/ha,103,sem,
+SRC01,soybean,cycle2 (2009-10),,BIOORG,organic,yield,1739,kg/ha,117,sem,
+SRC01,wheat,cycle2 (2009-10),,BIOORG,organic,yield,3303,kg/ha,191,sem,
+SRC01,total_rotation,cycle2 (2009-10),,BIOORG,organic,yield,6984,kg/ha,239,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,CON,conventional,yield,1614,kg/ha,43,sem,
+SRC01,soybean,cycle2 (2009-10),,CON,conventional,yield,1993,kg/ha,108,sem,
+SRC01,wheat,cycle2 (2009-10),,CON,conventional,yield,3273,kg/ha,175,sem,
+SRC01,total_rotation,cycle2 (2009-10),,CON,conventional,yield,6880,kg/ha,119,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,CONBT,conventional,yield,1834,kg/ha,179,sem,
+SRC01,wheat2,cycle2 (2009-10),,CONBT,conventional,yield,1573,kg/ha,169,sem,extra wheat on CONBT only; already included in total_rotation; label separately
+SRC01,soybean,cycle2 (2009-10),,CONBT,conventional,yield,1997,kg/ha,161,sem,
+SRC01,wheat,cycle2 (2009-10),,CONBT,conventional,yield,3481,kg/ha,182,sem,
+SRC01,total_rotation,cycle2 (2009-10),,CONBT,conventional,yield,8885,kg/ha,390,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,BIODYN,organic,yield,1971,kg/ha,64,sem,
+SRC01,soybean,average 2007-10,,BIODYN,organic,yield,1603,kg/ha,104,sem,
+SRC01,wheat,average 2007-10,,BIODYN,organic,yield,3167,kg/ha,132,sem,
+SRC01,total_rotation,average 2007-10,,BIODYN,organic,yield,6741,kg/ha,270,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,BIOORG,organic,yield,2007,kg/ha,56,sem,
+SRC01,soybean,average 2007-10,,BIOORG,organic,yield,1638,kg/ha,114,sem,
+SRC01,wheat,average 2007-10,,BIOORG,organic,yield,3067,kg/ha,125,sem,
+SRC01,total_rotation,average 2007-10,,BIOORG,organic,yield,6712,kg/ha,257,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,CON,conventional,yield,2157,kg/ha,157,sem,
+SRC01,soybean,average 2007-10,,CON,conventional,yield,1738,kg/ha,113,sem,
+SRC01,wheat,average 2007-10,,CON,conventional,yield,3767,kg/ha,187,sem,
+SRC01,total_rotation,average 2007-10,,CON,conventional,yield,7662,kg/ha,455,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,CONBT,conventional,yield,2484,kg/ha,207,sem,
+SRC01,wheat2,average 2007-10,,CONBT,conventional,yield,787,kg/ha,,none,extra wheat on CONBT only; already included in total_rotation; label separately; average includes years without wheat2
+SRC01,soybean,average 2007-10,,CONBT,conventional,yield,1735,kg/ha,140,sem,
+SRC01,wheat,average 2007-10,,CONBT,conventional,yield,3605,kg/ha,161,sem,
+SRC01,total_rotation,average 2007-10,,CONBT,conventional,yield,8610,kg/ha,376,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle1 (2007-08),,BIODYN,organic,gross_margin,38243,INR/ha,2226,sem,
+SRC01,soybean,cycle1 (2007-08),,BIODYN,organic,gross_margin,19211,INR/ha,4210,sem,
+SRC01,wheat,cycle1 (2007-08),,BIODYN,organic,gross_margin,26044,INR/ha,1584,sem,
+SRC01,total_rotation,cycle1 (2007-08),,BIODYN,organic,gross_margin,83498,INR/ha,8021,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle1 (2007-08),,BIOORG,organic,gross_margin,38676,INR/ha,1203,sem,
+SRC01,soybean,cycle1 (2007-08),,BIOORG,organic,gross_margin,21830,INR/ha,4858,sem,
+SRC01,wheat,cycle1 (2007-08),,BIOORG,organic,gross_margin,24420,INR/ha,1291,sem,
+SRC01,total_rotation,cycle1 (2007-08),,BIOORG,organic,gross_margin,84926,INR/ha,8268,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle1 (2007-08),,CON,conventional,gross_margin,51792,INR/ha,2779,sem,
+SRC01,soybean,cycle1 (2007-08),,CON,conventional,gross_margin,18401,INR/ha,4093,sem,
+SRC01,wheat,cycle1 (2007-08),,CON,conventional,gross_margin,37099,INR/ha,2221,sem,
+SRC01,total_rotation,cycle1 (2007-08),,CON,conventional,gross_margin,107292,INR/ha,4546,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle1 (2007-08),,CONBT,conventional,gross_margin,60811,INR/ha,4851,sem,
+SRC01,soybean,cycle1 (2007-08),,CONBT,conventional,gross_margin,18147,INR/ha,4719,sem,
+SRC01,wheat,cycle1 (2007-08),,CONBT,conventional,gross_margin,31361,INR/ha,2832,sem,
+SRC01,total_rotation,cycle1 (2007-08),,CONBT,conventional,gross_margin,110319,INR/ha,8308,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,BIODYN,organic,gross_margin,62786,INR/ha,7217,sem,
+SRC01,soybean,cycle2 (2009-10),,BIODYN,organic,gross_margin,32176,INR/ha,1683,sem,
+SRC01,wheat,cycle2 (2009-10),,BIODYN,organic,gross_margin,30764,INR/ha,2374,sem,
+SRC01,total_rotation,cycle2 (2009-10),,BIODYN,organic,gross_margin,125726,INR/ha,6721,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,BIOORG,organic,gross_margin,64490,INR/ha,6714,sem,
+SRC01,soybean,cycle2 (2009-10),,BIOORG,organic,gross_margin,30812,INR/ha,2278,sem,
+SRC01,wheat,cycle2 (2009-10),,BIOORG,organic,gross_margin,30443,INR/ha,2181,sem,
+SRC01,total_rotation,cycle2 (2009-10),,BIOORG,organic,gross_margin,125745,INR/ha,9354,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,CON,conventional,gross_margin,42962,INR/ha,4653,sem,
+SRC01,soybean,cycle2 (2009-10),,CON,conventional,gross_margin,28949,INR/ha,3724,sem,
+SRC01,wheat,cycle2 (2009-10),,CON,conventional,gross_margin,24773,INR/ha,2028,sem,
+SRC01,total_rotation,cycle2 (2009-10),,CON,conventional,gross_margin,96683,INR/ha,6701,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,cycle2 (2009-10),,CONBT,conventional,gross_margin,43810,INR/ha,2995,sem,
+SRC01,wheat2,cycle2 (2009-10),,CONBT,conventional,gross_margin,4837,INR/ha,2190,sem,extra wheat on CONBT only; already included in total_rotation; label separately
+SRC01,soybean,cycle2 (2009-10),,CONBT,conventional,gross_margin,29399,INR/ha,4644,sem,
+SRC01,wheat,cycle2 (2009-10),,CONBT,conventional,gross_margin,27037,INR/ha,2117,sem,
+SRC01,total_rotation,cycle2 (2009-10),,CONBT,conventional,gross_margin,105082,INR/ha,5232,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,BIODYN,organic,gross_margin,50514,INR/ha,4918,sem,
+SRC01,soybean,average 2007-10,,BIODYN,organic,gross_margin,25694,INR/ha,2758,sem,
+SRC01,wheat,average 2007-10,,BIODYN,organic,gross_margin,28404,INR/ha,1507,sem,
+SRC01,total_rotation,average 2007-10,,BIODYN,organic,gross_margin,104612,INR/ha,7461,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,BIOORG,organic,gross_margin,51583,INR/ha,4789,sem,
+SRC01,soybean,average 2007-10,,BIOORG,organic,gross_margin,26321,INR/ha,2865,sem,
+SRC01,wheat,average 2007-10,,BIOORG,organic,gross_margin,27432,INR/ha,1450,sem,
+SRC01,total_rotation,average 2007-10,,BIOORG,organic,gross_margin,105335,INR/ha,7008,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,CON,conventional,gross_margin,47377,INR/ha,2852,sem,
+SRC01,soybean,average 2007-10,,CON,conventional,gross_margin,23675,INR/ha,2780,sem,
+SRC01,wheat,average 2007-10,,CON,conventional,gross_margin,30936,INR/ha,2155,sem,
+SRC01,total_rotation,average 2007-10,,CON,conventional,gross_margin,101988,INR/ha,3089,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,average 2007-10,,CONBT,conventional,gross_margin,52310,INR/ha,3165,sem,
+SRC01,wheat2,average 2007-10,,CONBT,conventional,gross_margin,2418,INR/ha,,none,extra wheat on CONBT only; already included in total_rotation; label separately; average includes years without wheat2
+SRC01,soybean,average 2007-10,,CONBT,conventional,gross_margin,23773,INR/ha,3311,sem,
+SRC01,wheat,average 2007-10,,CONBT,conventional,gross_margin,29199,INR/ha,1797,sem,
+SRC01,total_rotation,average 2007-10,,CONBT,conventional,gross_margin,107701,INR/ha,3849,sem,rotation total; exclude from individual-crop comparisons
+SRC01,cotton,mean 2007-2010 (4 yrs),,BIODYN,organic,cost_total,14766.0,INR/ha,,,
+SRC01,cotton,mean 2007-2010 (4 yrs),,BIOORG,organic,cost_total,14761.0,INR/ha,,,
+SRC01,cotton,mean 2007-2010 (4 yrs),,CON,conventional,cost_total,18838.0,INR/ha,,,
+SRC01,cotton,mean 2007-2010 (4 yrs),,CONBT,conventional,cost_total,21993.0,INR/ha,,,
+SRC01,soybean,mean 2007-2010 (4 yrs),,BIODYN,organic,cost_total,7495.0,INR/ha,,,
+SRC01,soybean,mean 2007-2010 (4 yrs),,BIOORG,organic,cost_total,7377.0,INR/ha,,,
+SRC01,soybean,mean 2007-2010 (4 yrs),,CON,conventional,cost_total,12337.0,INR/ha,,,
+SRC01,soybean,mean 2007-2010 (4 yrs),,CONBT,conventional,cost_total,12325.0,INR/ha,,,
+SRC01,wheat,mean 2007-2010 (4 yrs),,BIODYN,organic,cost_total,7443.0,INR/ha,,,
+SRC01,wheat,mean 2007-2010 (4 yrs),,BIOORG,organic,cost_total,7350.0,INR/ha,,,
+SRC01,wheat,mean 2007-2010 (4 yrs),,CON,conventional,cost_total,10947.0,INR/ha,,,
+SRC01,wheat,mean 2007-2010 (4 yrs),,CONBT,conventional,cost_total,11065.0,INR/ha,,,
+SRC03,,2016+2018,0-20 cm,BIODYN,organic,soc_stock,23.6,t/ha,0.23,as_printed_plusminus_type_not_stated,
+SRC03,,2016+2018,0-20 cm,BIOORG,organic,soc_stock,22.8,t/ha,0.18,as_printed_plusminus_type_not_stated,
+SRC03,,2016+2018,0-20 cm,CON,conventional,soc_stock,22.3,t/ha,0.28,as_printed_plusminus_type_not_stated,
+SRC03,,2016+2018,0-20 cm,CONBT,conventional,soc_stock,17.6,t/ha,0.22,as_printed_plusminus_type_not_stated,
+SRC03,,2016+2018,0-20 cm,BIODYN,organic,bulk_density,0.99,g/cm3,0.05,as_printed_plusminus_type_not_stated,
+SRC03,,2016+2018,0-20 cm,BIOORG,organic,bulk_density,1.02,g/cm3,0.05,as_printed_plusminus_type_not_stated,
+SRC03,,2016+2018,0-20 cm,CON,conventional,bulk_density,1.13,g/cm3,0.03,as_printed_plusminus_type_not_stated,
+SRC03,,2016+2018,0-20 cm,CONBT,conventional,bulk_density,1.01,g/cm3,0.04,as_printed_plusminus_type_not_stated,
